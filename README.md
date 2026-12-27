@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0053-maximum-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -25,4 +26,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0035-search-insert-position) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
