@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0053-maximum-subarray) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0240-search-a-2d-matrix-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -26,12 +27,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0035-search-insert-position) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0240-search-a-2d-matrix-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0053-maximum-subarray) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0240-search-a-2d-matrix-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0053-maximum-subarray) |
+## Matrix
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
