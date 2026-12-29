@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0240-search-a-2d-matrix-ii) |
 ## Two Pointers
 |  |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0240-search-a-2d-matrix-ii) |
 ## Stack
 |  |
@@ -63,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0066-plus-one) |
+## Hash Table
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/Nikita-Devsarkar/Leetcode_Probleam/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
